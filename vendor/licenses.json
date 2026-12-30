@@ -1,0 +1,170 @@
+[
+ {
+  "name": "ffmpeg.wasm",
+  "version": "0.13.0",
+  "license": "MIT",
+  "url": "https://github.com/ffmpegwasm/ffmpeg.wasm"
+ },
+ {
+  "name": "ffmpeg core",
+  "version": "0.13.0",
+  "license": "GPL-2.0-or-later",
+  "url": "https://github.com/ffmpegwasm/ffmpeg.wasm"
+ },
+ {
+  "name": "magick-wasm (ImageMagick)",
+  "version": "0.0.47",
+  "license": "Apache-2.0",
+  "url": "https://github.com/dlemstra/magick-wasm"
+ },
+ {
+  "name": "pandoc (wasm)",
+  "version": "1.2.0",
+  "license": "GPL-2.0-or-later",
+  "url": "https://github.com/pandoc/pandoc-wasm"
+ },
+ {
+  "name": "browser_wasi_shim",
+  "version": "0.4.2",
+  "license": "MIT OR Apache-2.0",
+  "url": "https://github.com/bjorn3/browser_wasi_shim"
+ },
+ {
+  "name": "typst.ts compiler",
+  "version": "0.7.0",
+  "license": "Apache-2.0",
+  "url": "https://github.com/Myriad-Dreamin/typst.ts"
+ },
+ {
+  "name": "pdf.js",
+  "version": "6.5.438",
+  "license": "Apache-2.0",
+  "url": "https://github.com/mozilla/pdf.js"
+ },
+ {
+  "name": "pdf-lib",
+  "version": "2.11.1",
+  "license": "MIT",
+  "url": "https://github.com/cantoo-scribe/pdf-lib"
+ },
+ {
+  "name": "fontkit",
+  "version": "2.0.12",
+  "license": "MIT",
+  "url": "https://github.com/cantoo-scribe/fontkit"
+ },
+ {
+  "name": "tesseract.js",
+  "version": "7.0.0",
+  "license": "Apache-2.0",
+  "url": "https://github.com/naptha/tesseract.js"
+ },
+ {
+  "name": "tesseract.js-core",
+  "version": "7.0.0",
+  "license": "Apache-2.0",
+  "url": "https://github.com/naptha/tesseract.js-core"
+ },
+ {
+  "name": "SheetJS",
+  "version": "0.18.5",
+  "license": "Apache-2.0",
+  "url": "https://github.com/SheetJS/sheetjs"
+ },
+ {
+  "name": "fflate",
+  "version": "0.8.4",
+  "license": "MIT",
+  "url": "https://github.com/101arrowz/fflate"
+ },
+ {
+  "name": "7z-wasm (7-Zip)",
+  "version": "1.2.0",
+  "license": "LGPL-2.1 + unRAR restriction",
+  "url": "https://github.com/use-strict/7z-wasm"
+ },
+ {
+  "name": "wawoff2",
+  "version": "2.0.1",
+  "license": "MIT",
+  "url": "https://www.npmjs.com/package/wawoff2"
+ },
+ {
+  "name": "qrcode-generator",
+  "version": "2.0.4",
+  "license": "MIT",
+  "url": "https://github.com/kazuhikoarase/qrcode-generator"
+ },
+ {
+  "name": "jsQR",
+  "version": "1.4.0",
+  "license": "Apache-2.0",
+  "url": "https://github.com/cozmo/jsQR"
+ },
+ {
+  "name": "js-yaml",
+  "version": "5.6.2",
+  "license": "MIT",
+  "url": "https://www.npmjs.com/package/js-yaml"
+ },
+ {
+  "name": "matter.js",
+  "version": "0.20.0",
+  "license": "MIT",
+  "url": "https://github.com/liabru/matter-js"
+ },
+ {
+  "name": "imagetracerjs",
+  "version": "1.2.6",
+  "license": "Unlicense",
+  "url": "https://github.com/jankovicsandras/imagetracerjs"
+ },
+ {
+  "name": "mediabunny",
+  "version": "1.66.8",
+  "license": "MPL-2.0",
+  "url": "https://github.com/Vanilagy/mediabunny"
+ },
+ {
+  "name": "Noto Sans",
+  "version": "0.4.2",
+  "license": "MIT AND OFL-1.1",
+  "url": "https://github.com/expo/google-fonts"
+ },
+ {
+  "name": "Noto Serif",
+  "version": "0.4.2",
+  "license": "MIT AND OFL-1.1",
+  "url": "https://github.com/expo/google-fonts"
+ },
+ {
+  "name": "Noto Sans Mono",
+  "version": "0.4.2",
+  "license": "MIT AND OFL-1.1",
+  "url": "https://github.com/expo/google-fonts"
+ },
+ {
+  "name": "Noto Sans Math",
+  "version": "0.4.2",
+  "license": "MIT AND OFL-1.1",
+  "url": "https://github.com/expo/google-fonts"
+ },
+ {
+  "name": "Big Shoulders",
+  "version": "6.0.3",
+  "license": "OFL-1.1",
+  "url": "https://github.com/fontsource/font-files"
+ },
+ {
+  "name": "Hanken Grotesk",
+  "version": "6.0.2",
+  "license": "OFL-1.1",
+  "url": "https://github.com/fontsource/font-files"
+ },
+ {
+  "name": "Tesseract language data",
+  "version": "1.0.0",
+  "license": "MIT",
+  "url": "https://github.com/naptha/tessdata"
+ }
+]
