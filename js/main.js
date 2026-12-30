@@ -165,4 +165,4 @@ addEventListener('paste', e => { if (e.target.closest?.('input, textarea, [conte
 addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (!document.querySelector('dialog[open]')) openSearch() } })
 document.getElementById('find').onclick = () => openSearch()
 route()
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js')
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { }) // works without it too
